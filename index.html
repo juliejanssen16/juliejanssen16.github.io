@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio Julie Janssen SD4A</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=jour-projects-1" />
   </head>
  <body>
   <div class="scrollProgress" aria-hidden="true">
@@ -64,7 +64,8 @@
 	  <button id="buttonProjectsOverview" class="bubbly-button tablinks" role="menuitem" data-menu-copy="A full overview of all projects and categories." onclick="openTab(event, 'ProjectsOverview')">Projects Overview</button>
 	  <span class="menuGroupLabel" role="presentation">Best work · outside of school</span>
 	  <button id="buttonBestWork" class="bubbly-button tablinks" role="menuitem" data-menu-copy="A quick path to the projects I am most proud of." onclick="openTab(event, 'BestWork')">Best Work</button>
-	  <button id="buttonJourHelpOCD" class="bubbly-button tablinks" role="menuitem" data-menu-copy="Outside of school: calm OCD, autism, and DID awareness guides." onclick="openTab(event, 'jourHelpOCD')">JourHelp Guides</button>
+	  <button id="buttonJourHelpOCD" class="bubbly-button tablinks" role="menuitem" data-menu-copy="My mental health platform, awareness guides, support tools and community." onclick="openTab(event, 'jourHelpOCD')">JourHelp</button>
+	  <button id="buttonJourPapers" class="bubbly-button tablinks" role="menuitem" data-menu-copy="My cozy, endless psychology-office paperwork simulator." onclick="openTab(event, 'jourPapers')">JourPapers</button>
 	  <button id="buttonStimQuest" class="bubbly-button tablinks" role="menuitem" data-menu-copy="Outside of school: a gentle fidget-finding game." onclick="openTab(event, 'stimQuest')">StimQuest</button>
 	  <button id="buttonSquishly" class="bubbly-button tablinks" role="menuitem" data-menu-copy="Outside of school: a soft sensory playground with slime, sand, bubbles, and drift orbs." onclick="openTab(event, 'squishly')">Squishly</button>
 	  <button id="buttonLuminary" class="bubbly-button tablinks" role="menuitem" data-menu-copy="Outside of school: a Bible study web app with notes, search, and highlights." onclick="openTab(event, 'luminary')">Luminary</button>
@@ -171,24 +172,38 @@
 	          autism changed my life, and I wanted to create something that could
 	          help at least one person feel less alone. I base my work on both
 	          personal experience and ongoing research into psychology and
-	          neurodivergence.
+	          neurodivergence. JourHelp now also includes a Toolbox, a personal Calm Plan, a low-stimulation mode, practical support cards and a Discord peer-support community.
 	        </p>
 	      </div>
-	      <a class="featureLink" href="https://jourhelp.nl" target="_blank" rel="noopener noreferrer">Visit JourHelp</a>
+	      <div class="jourHomeActions">
+        <a class="featureLink" href="https://jourhelp.nl/" target="_blank" rel="noopener noreferrer">Visit JourHelp</a>
+        <button class="linkBtn tablinks" type="button" onclick="openTab(event, 'jourHelpOCD')">View project</button>
+      </div>
 	    </section>
 
+    <section class="jourHelpFeature jourPapersHome" aria-labelledby="jourPapersHomeTitle">
+      <div>
+        <span class="sectionEyebrow">My latest release · A JourHelp project</span>
+        <div class="featureTitleRow"><h1 id="jourPapersHomeTitle">JourPapers</h1><span class="ownerBadge">Playable now</span></div>
+        <p>A cozy, endless 2D browser simulation set in a fictional psychology office. Sort and review detailed dossiers, mark errors, write reports, sign paperwork, scan and file it, and customize your desk with no timer. Available on its own website and itch.io.</p>
+      </div>
+      <div class="jourHomeActions">
+        <a class="featureLink" href="https://jourpapers.nl/" target="_blank" rel="noopener noreferrer">Play JourPapers</a>
+        <button class="linkBtn tablinks" type="button" onclick="openTab(event, 'jourPapers')">View project</button>
+      </div>
+    </section>
 	    <section class="portfolioStats" aria-label="Portfolio highlights">
 	      <div class="statItem">
 	        <strong>15+</strong>
 	        <span>Projects</span>
 	      </div>
 	      <div class="statItem">
-	        <strong>5</strong>
+	        <strong>6</strong>
 	        <span>Live websites</span>
 	      </div>
 	      <div class="statItem">
-	        <strong>2</strong>
-	        <span>Support guides</span>
+	        <strong>3</strong>
+	        <span>Awareness guides</span>
 	      </div>
 	    </section>
 
@@ -306,16 +321,16 @@
 	    </div>
 
 		    <div class="projectGrid">
-		      <article class="projectCard" data-category="support web" data-search="jourhelp guides ocd autism did dissociative identity disorder support accessibility html css javascript live website personal project">
-		        <img src="images/JourHelpAutismGuide.png" alt="Screenshot of the JourHelp autism guide" />
+		      <article class="projectCard" data-category="support web" data-search="jourhelp guides ocd autism did dissociative identity disorder mental health toolbox calm plan discord peer support accessibility html css javascript live website personal project trailer branding">
+		        <img class="jourCardImage" src="media/jourhelp/trailer-cover.webp" alt="JourHelp official project trailer artwork" loading="lazy" />
 		        <div class="projectBody">
-		          <h2>JourHelp Guides</h2>
+		          <h2>JourHelp</h2>
 		          <div class="statusBadges" aria-label="Project status">
 		            <span>Live website</span>
 		            <span>Outside of school</span>
 		            <span>Personal project</span>
 		          </div>
-		          <p>Awareness guides about OCD, autism, and DID with calm explanations, accessible sections, and supportive information.</p>
+		          <p>A mental health awareness platform with OCD, autism and DID guides, a Toolbox, a Calm Plan and a peer-support community.</p>
 		          <div class="toolTags" aria-label="Tools used">
 		            <span>HTML</span>
 		            <span>CSS</span>
@@ -325,6 +340,17 @@
 		          <button class="linkBtn tablinks" onclick="openTab(event, 'jourHelpOCD')">Open project →</button>
 		        </div>
 		      </article>
+
+          <article class="projectCard" data-category="support web game" data-search="jourpapers cozy endless paperwork simulator psychology office browser game mental health accessibility dyslexia dyscalculia supabase google cloud save html css javascript itch io trailer">
+            <img class="jourCardImage" src="media/jourpapers/trailer-cover.webp" alt="JourPapers official trailer artwork with pastel pink stationery" loading="lazy" />
+            <div class="projectBody">
+              <h2>JourPapers</h2>
+              <div class="statusBadges" aria-label="Project status"><span>Released</span><span>Browser game</span><span>itch.io</span></div>
+              <p>Endless fictional psychology-office casework with detailed records, manual paperwork, accessibility tools and a cozy desk to customize.</p>
+              <div class="toolTags" aria-label="Tools used"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span></div>
+              <button class="linkBtn tablinks" type="button" onclick="openTab(event, 'jourPapers')">Open project →</button>
+            </div>
+          </article>
 
 		      <article class="projectCard" data-category="support web game" data-search="stimquest fidget finder support web game javascript sensory friendly live website personal project">
 		        <img src="images/StimQuestFidgetFinder.png" alt="Screenshot of the StimQuest fidget finder" />
@@ -422,7 +448,8 @@
 	    <div class="overviewGrid">
 	      <article>
 	        <h2>Best work · outside of school</h2>
-	        <button class="overviewLink tablinks" onclick="openTab(event, 'jourHelpOCD')">JourHelp Guides</button>
+	        <button class="overviewLink tablinks" onclick="openTab(event, 'jourHelpOCD')">JourHelp</button>
+        <button class="overviewLink tablinks" onclick="openTab(event, 'jourPapers')">JourPapers</button>
 	        <button class="overviewLink tablinks" onclick="openTab(event, 'stimQuest')">StimQuest</button>
 	        <button class="overviewLink tablinks" onclick="openTab(event, 'squishly')">Squishly</button>
 	        <button class="overviewLink tablinks" onclick="openTab(event, 'luminary')">Luminary</button>
@@ -456,64 +483,105 @@
 	  </div>
 
 	  <!-- EXISTING PROJECT TABS (your content, lightly tidied) -->
-	  <div id="jourHelpOCD" class="tabContent">
-	    <h1 id="jourHelpOCDTitle">JourHelp Guides</h1>
-	    <div class="projectScreenshotGrid" aria-label="JourHelp screenshot gallery">
-	      <figure>
-	        <img src="images/JourHelpAutismGuide.png" id="jourHelpAutismImage" alt="Screenshot of the JourHelp autism guide" />
-	        <figcaption>Autism awareness guide</figcaption>
-	      </figure>
-	      <figure>
-	        <img src="images/JourHelpOCDGuide.png" id="jourHelpOCDImage" alt="Screenshot of the JourHelp OCD guide" />
-	        <figcaption>OCD awareness guide</figcaption>
-	      </figure>
-	      <figure>
-	        <img src="images/JourHelpDIDGuide.png" id="jourHelpDIDImage" alt="Screenshot of the JourHelp DID guide" />
-	        <figcaption>DID awareness guide</figcaption>
-	      </figure>
-	    </div>
-		    <p id="jourHelpOCDParagraph">
-	      The JourHelp guides are part of JourHelp, my own website about OCD, autism, and DID.
-	      I made these pages to explain these topics in a calm, compassionate, and informative way.
-	      The OCD guide includes information about what OCD is, different types, symptoms, treatment, personal stories,
-	      and coping strategies. The autism guide focuses on understanding autism, characteristics, strengths, sensory
-	      needs, diagnosis, support, and real experiences. The DID guide explains dissociation, parts, systems, myths,
-	      support, grounding, and when to seek professional care. The goal is to make these subjects feel easier to start reading,
-	      especially for people who may already feel overwhelmed or misunderstood.
-		    </p>
-			    <div class="projectMeta">
-			      <div>
-			        <h2>Status</h2>
-			        <p>Live website · Outside of school · Personal project</p>
-			      </div>
-		      <div>
-		        <h2>Tools used</h2>
-		        <div class="toolTags">
-		          <span>HTML</span>
-		          <span>CSS</span>
-		          <span>JavaScript</span>
-		          <span>Accessibility</span>
-		        </div>
-		      </div>
-			    </div>
-			    <p class="outsideSchoolNote">This is an outside of school project and part of my own JourHelp work.</p>
-			    <div class="difficultyBadge">Confidence: challenging but proud of it</div>
-		    <div class="learnedGrid">
-		      <article>
-		        <h2>What I worked on</h2>
-		        <p>I created JourHelp and built the guides to present OCD, autism, and DID information in a calm way.</p>
-		      </article>
-		      <article>
-		        <h2>Hardest part</h2>
-		        <p>The hardest part was doing research and turning information into clear, readable content.</p>
-		      </article>
-		      <article>
-		        <h2>What I learned</h2>
-		        <p>I learned more about autism, OCD, DID, and coding a supportive website experience.</p>
-		      </article>
-		    </div>
-		    <a class="projectVisitLink" href="https://jourhelp.nl/#did" target="_blank" rel="noopener noreferrer">Visit project</a>
-		  </div>
+  <div id="jourHelpOCD" class="tabContent jourCaseStudy">
+    <header class="jourProjectHeader">
+      <span class="sectionEyebrow">My own platform · Psychology &amp; support</span>
+      <h1 id="jourHelpOCDTitle">JourHelp</h1>
+      <p class="jourLead">A gentle online space for mental health awareness, neurodiversity, learning and peer support.</p>
+      <img class="jourBrand" src="media/jourhelp/brand.webp" alt="JourHelp Psychology &amp; Support logo" loading="lazy" />
+      <div class="jourProjectActions">
+        <a class="featureLink" href="https://jourhelp.nl/" target="_blank" rel="noopener noreferrer">Visit JourHelp</a>
+        <a class="jourSecondaryLink" href="https://discord.gg/Hsb8mR8waq" target="_blank" rel="noopener noreferrer">Join the Discord</a>
+        <button class="linkBtn tablinks" type="button" onclick="openTab(event, 'jourPapers')">Explore JourPapers</button>
+      </div>
+      <div class="statusBadges"><span>Live website</span><span>Personal project</span><span>Founder &amp; creator: Julie Janssen</span></div>
+    </header>
+    <section class="jourSection" aria-labelledby="jhAboutHeading">
+      <h2 id="jhAboutHeading">The idea behind JourHelp</h2>
+      <p>I created JourHelp to make psychology and neurodivergence easier to approach, especially when people feel misunderstood or overwhelmed. It brings awareness guides and approachable digital support tools together in a calm design that lets people choose what they need, at their own pace.</p>
+      <div class="toolTags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Accessible UX</span><span>Local storage</span><span>Content research</span></div>
+    </section>
+    <section class="jourSection" aria-labelledby="jourhelpTrailerHeading">
+    <h2 id="jourhelpTrailerHeading">Official trailer</h2>
+    <video class="jourVideo" controls playsinline preload="none" poster="media/jourhelp/trailer-cover.webp" aria-label="JourHelp official trailer"><source src="media/jourhelp/trailer.mp4" type="video/mp4">Your browser does not support video playback. <a href="media/jourhelp/trailer.mp4">Open the trailer</a>.</video>
+    <p class="jourMediaNote">A 43-second overview with real website screenshots, on-screen captions and original music. <a href="media/jourhelp/trailer.mp4">Open the video</a></p>
+  </section>
+    <section class="jourSection" aria-labelledby="jhFeaturesHeading">
+      <h2 id="jhFeaturesHeading">What's inside</h2>
+      <div class="jourFeatureGrid"><article><h3>OCD awareness</h3><p>Guides covering OCD themes, symptoms, common misconceptions, treatment information and further reading.</p></article><article><h3>Autism awareness</h3><p>Information about sensory differences, routines, masking, strengths, accommodations and supporting autistic people.</p></article><article><h3>DID awareness</h3><p>A respectful information guide about dissociation, identity states, common myths, grounding and when to seek professional care.</p></article><article><h3>Toolbox &amp; Calm Plan</h3><p>Optional local saving, personal support cards, sensory profiles, boundary scripts, accommodation requests and saved resources.</p></article><article><h3>Accessible, low-demand design</h3><p>A low-stimulation setting, readable sections, language switching, search, a glossary and simple reset screens.</p></article><article><h3>Community &amp; identity</h3><p>The JourHelp Discord offers peer support and conversation, with matching custom emojis, logos and project showcases.</p></article></div>
+      <p class="jourNotice"><strong>Educational information only.</strong> JourHelp is not a diagnostic tool, medical or psychological advice, therapy, or a crisis service.</p>
+    </section>
+    <section class="jourSection" aria-labelledby="jhGalleryHeading">
+      <h2 id="jhGalleryHeading">Website gallery</h2>
+      <div class="jourGallery"><figure><a href="media/jourhelp/ocd.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourhelp/ocd.webp" alt="OCD Explained awareness guide on JourHelp" loading="lazy" decoding="async" /></a><figcaption>OCD awareness guide</figcaption></figure><figure><a href="media/jourhelp/autism.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourhelp/autism.webp" alt="Autism Explained awareness guide on JourHelp" loading="lazy" decoding="async" /></a><figcaption>Autism awareness guide</figcaption></figure><figure><a href="media/jourhelp/did.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourhelp/did.webp" alt="DID Explained awareness guide on JourHelp" loading="lazy" decoding="async" /></a><figcaption>DID awareness guide</figcaption></figure><figure><a href="media/jourhelp/toolbox.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourhelp/toolbox.webp" alt="JourHelp My Toolbox page" loading="lazy" decoding="async" /></a><figcaption>My Toolbox</figcaption></figure><figure><a href="media/jourhelp/calm-plan.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourhelp/calm-plan.webp" alt="Fictional example of a JourHelp Calm Plan" loading="lazy" decoding="async" /></a><figcaption>My Calm Plan (example)</figcaption></figure><figure><a href="media/jourhelp/reset.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourhelp/reset.webp" alt="JourHelp low-stimulation overwhelm reset" loading="lazy" decoding="async" /></a><figcaption>Overwhelm reset</figcaption></figure></div>
+    </section>
+    <section class="jourSection" aria-labelledby="jhBrandHeading">
+      <h2 id="jhBrandHeading">Community branding</h2>
+      <p>Consistent pastel colors, a recognizable heart and psychology symbol, and 16 custom Discord emojis bring the project’s supportive identity into its community.</p>
+      <div class="jourGallery"><figure><a href="media/jourhelp/community-emojis.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourhelp/community-emojis.webp" alt="Sixteen JourHelp Discord emoji designs in light and dark previews" loading="lazy" decoding="async" /></a><figcaption>Custom Discord emoji collection</figcaption></figure><figure><a href="media/jourhelp/trailer-cover.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourhelp/trailer-cover.webp" alt="JourHelp official trailer artwork" loading="lazy" decoding="async" /></a><figcaption>Official trailer thumbnail</figcaption></figure><figure><a href="media/jourhelp/icon.png" target="_blank" rel="noopener noreferrer"><img src="media/jourhelp/icon.png" alt="JourHelp heart and psychology symbol channel watermark" loading="lazy" decoding="async" /></a><figcaption>Channel icon &amp; watermark</figcaption></figure></div>
+    </section>
+    <section class="jourSection" aria-labelledby="jhProcessHeading">
+      <h2 id="jhProcessHeading">Design &amp; development</h2>
+      <div class="jourFeatureGrid"><article><h3>My role</h3><p>Founder and project owner. I define the vision and shape the content, experience and brand.</p></article><article><h3>The challenge</h3><p>Make substantial information accessible and calm, while clearly separating education and peer support from clinical care.</p></article><article><h3>The approach</h3><p>Organize resources by need, reduce visual clutter, make tools optional and support users on different devices.</p></article></div>
+      <p class="jourMediaNote">Promotional trailer, thumbnail and community emoji artwork were produced with AI assistance.</p>
+    </section>
+  </div>
+
+  <div id="jourPapers" class="tabContent jourCaseStudy">
+    <header class="jourProjectHeader">
+      <span class="sectionEyebrow">A JourHelp project · Browser game</span>
+      <h1 id="jourPapersTitle">JourPapers</h1>
+      <p class="jourLead">A little order, one paper at a time. An endless, cozy 2D paperwork simulator set in a fictional psychology office.</p>
+      <img class="jourBrand" src="media/jourpapers/brand.webp" alt="JourPapers Records Bureau banner" loading="lazy" />
+      <div class="jourProjectActions">
+        <a class="featureLink" href="https://jourpapers.nl/" target="_blank" rel="noopener noreferrer">Play on JourPapers</a>
+        <a class="jourSecondaryLink" href="https://jourhelp.itch.io/jourpapers" target="_blank" rel="noopener noreferrer">Play on itch.io</a>
+        <a class="jourSecondaryLink" href="https://github.com/juliejanssen16/JourPapers" target="_blank" rel="noopener noreferrer">View GitHub repository</a>
+      </div>
+      <div class="statusBadges"><span>Released · December 2026</span><span>Free browser game</span><span>Personal project</span></div>
+    </header>
+    <section class="jourSection" aria-labelledby="jpAboutHeading">
+      <h2 id="jpAboutHeading">The idea behind JourPapers</h2>
+      <p>I wanted a genuinely detailed paperwork sim with a predictable, satisfying workflow and no pressure from a timer. JourPapers combines my interests in psychology, categorization, paperwork and interactive web development: the player works through fictional dossiers, makes decisions based on the documents, and keeps their own desk organized.</p>
+      <div class="toolTags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span><span>Google OAuth</span><span>GitHub Pages</span><span>HTML5 game</span><span>Accessibility</span></div>
+    </section>
+    <section class="jourSection" aria-labelledby="jourpapersTrailerHeading">
+    <h2 id="jourpapersTrailerHeading">Official trailer</h2>
+    <video class="jourVideo" controls playsinline preload="none" poster="media/jourpapers/trailer-cover.webp" aria-label="JourPapers official trailer"><source src="media/jourpapers/trailer.mp4" type="video/mp4">Your browser does not support video playback. <a href="media/jourpapers/trailer.mp4">Open the trailer</a>.</video>
+    <p class="jourMediaNote">A 43-second overview with real gameplay screenshots, on-screen captions and original music. <a href="media/jourpapers/trailer.mp4">Open the video</a></p>
+  </section>
+    <section class="jourSection" aria-labelledby="jpWorkflowHeading">
+      <h2 id="jpWorkflowHeading">The paperwork workflow</h2>
+      <ol class="jourSteps">
+        <li><strong>Sort &amp; tidy</strong><span>Choose a category, reorder pages and remove duplicate or blank scans.</span></li>
+        <li><strong>Read &amp; mark</strong><span>Read detailed documents, compare the data with reference records and log exact errors.</span></li>
+        <li><strong>Write a report</strong><span>Transcribe values, cite evidence, record findings and recommendations in your own words.</span></li>
+        <li><strong>Sign manually</strong><span>Draw a fictional signature on the forms with mouse, touch or keyboard.</span></li>
+        <li><strong>Scan &amp; file</strong><span>Fill in routing information, dispatch, complete the logbook and optionally review worked answers.</span></li>
+      </ol>
+    </section>
+    <section class="jourSection" aria-labelledby="jpFeaturesHeading">
+      <h2 id="jpFeaturesHeading">Game systems &amp; features</h2>
+      <div class="jourFeatureGrid"><article><h3>Endless detailed dossiers</h3><p>Generated appointment, referral, consent and records cases with many sheets, comparisons, revisits, revisions and diverse fictional names.</p></article><article><h3>Fictional diagnostic mode &amp; Psych Wiki</h3><p>Optional warning-gated simulation of fictional clinical paperwork, evidence and differential reasoning, with original sourced educational summaries.</p></article><article><h3>Specialist desks</h3><p>Reconciliation, scheduling, second-reader reviews, archive requests, office circulars, redaction, linked dossiers and closing logbooks.</p></article><article><h3>Evidence &amp; feedback</h3><p>Error logs, evidence boards, sticky tabs, side-by-side reference checks and optional worked answers and self-grading after a case.</p></article><article><h3>Accessible at your own pace</h3><p>Reading and Number Tools, keyboard controls, responsive layout, optional focus or reduced motion preferences, and no time limit.</p></article><article><h3>Progress &amp; customization</h3><p>Achievement stamps, 82 collectible stationery supplies, interactive desk-reset stations, playtime tracking and explicit saving choices.</p></article><article><h3>Account &amp; browser releases</h3><p>Google sign-in and optional cloud saving on the main website via Supabase; separate local browser saving in the itch.io edition.</p></article><article><h3>Privacy &amp; safety</h3><p>Fictional client records, optional browser storage, clear saving controls and explicit diagnostic-mode disclaimers.</p></article></div>
+      <p class="jourNotice"><strong>Fictional game only.</strong> JourPapers is not a psychological assessment or medical advice. Do not enter real client details. AI assisted the site's development, fictional case materials and promotional media.</p>
+    </section>
+    <section class="jourSection" aria-labelledby="jpGalleryHeading">
+      <h2 id="jpGalleryHeading">Gameplay gallery</h2>
+      <div class="jourGallery"><figure><a href="media/jourpapers/desk.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourpapers/desk.webp" alt="JourPapers work tray and main desk" loading="lazy" decoding="async" /></a><figcaption>Main work tray</figcaption></figure><figure><a href="media/jourpapers/dossier.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourpapers/dossier.webp" alt="Fictional psychology appointment dossier reader" loading="lazy" decoding="async" /></a><figcaption>Dossier reader</figcaption></figure><figure><a href="media/jourpapers/comparison.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourpapers/comparison.webp" alt="Side-by-side comparison cards displaying record discrepancies" loading="lazy" decoding="async" /></a><figcaption>Record comparison</figcaption></figure><figure><a href="media/jourpapers/signing.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourpapers/signing.webp" alt="Manual fictional signing pads" loading="lazy" decoding="async" /></a><figcaption>Signing desk</figcaption></figure><figure><a href="media/jourpapers/shop.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourpapers/shop.webp" alt="Stationery shop themed collections" loading="lazy" decoding="async" /></a><figcaption>Stationery shop</figcaption></figure><figure><a href="media/jourpapers/wiki.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourpapers/wiki.webp" alt="In-game Psych Wiki reference library" loading="lazy" decoding="async" /></a><figcaption>Psych Wiki</figcaption></figure><figure><a href="media/jourpapers/desk-reset.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourpapers/desk-reset.webp" alt="Interactive desk reset station" loading="lazy" decoding="async" /></a><figcaption>Desk reset</figcaption></figure></div>
+    </section>
+    <section class="jourSection" aria-labelledby="jpReleaseArtHeading">
+      <h2 id="jpReleaseArtHeading">Release artwork</h2>
+      <div class="jourGallery">
+        <figure><a href="media/jourpapers/store-cover.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourpapers/store-cover.webp" alt="JourPapers pink stationery itch.io cover image" loading="lazy" decoding="async" /></a><figcaption>itch.io cover art</figcaption></figure>
+        <figure><a href="media/jourpapers/trailer-cover.webp" target="_blank" rel="noopener noreferrer"><img src="media/jourpapers/trailer-cover.webp" alt="JourPapers official trailer thumbnail" loading="lazy" decoding="async" /></a><figcaption>Official trailer thumbnail</figcaption></figure>
+      </div>
+    </section>
+    <section class="jourSection" aria-labelledby="jpProcessHeading">
+      <h2 id="jpProcessHeading">Design &amp; development</h2>
+      <div class="jourFeatureGrid"><article><h3>My role</h3><p>Creator and project owner, directing the concept, gameplay, accessibility, aesthetics, content scope and public release. The game was built through AI-assisted implementation and iterative feedback.</p></article><article><h3>The challenge</h3><p>Keep a very detailed simulator organized and accessible while preserving a calm aesthetic and meaningful, hands-on interactions.</p></article><article><h3>Release</h3><p>The browser version runs on jourpapers.nl and a guest-save edition was published on itch.io in December 2026.</p></article></div>
+      <p class="jourMediaNote">© 2026 Julie Janssen · JourPapers. All rights reserved.</p>
+    </section>
+  </div>
 
 	  <div id="stimQuest" class="tabContent">
 	    <h1 id="stimQuestTitle">StimQuest</h1>
@@ -1133,12 +1201,14 @@
 
 	      <nav class="footerLinks" aria-label="Live projects">
 	        <h4>Live projects</h4>
-	        <a href="https://jourhelp.nl" target="_blank" rel="noopener noreferrer">JourHelp</a>
+	        <a href="https://jourhelp.nl/" target="_blank" rel="noopener noreferrer">JourHelp</a>
+        <a href="https://jourpapers.nl/" target="_blank" rel="noopener noreferrer">JourPapers</a>
 	        <a href="https://stimquest.nl" target="_blank" rel="noopener noreferrer">StimQuest</a>
 	        <a href="https://juliejanssen.nl/squishly/" target="_blank" rel="noopener noreferrer">Squishly</a>
 	        <a href="https://juliejanssen.nl/Luminary/" target="_blank" rel="noopener noreferrer">Luminary</a>
 	        <a href="https://juliejanssen.nl/clickbaitme" target="_blank" rel="noopener noreferrer">ClickbaitMe</a>
-	        <a href="#" onclick="openTab(event, 'jourHelpOCD')">JourHelp portfolio page</a>
+	        <a href="#jourHelpOCD" onclick="openTab(event, 'jourHelpOCD')">JourHelp portfolio page</a>
+        <a href="#jourPapers" onclick="openTab(event, 'jourPapers')">JourPapers portfolio page</a>
 	        <a href="#" onclick="openTab(event, 'stimQuest')">StimQuest portfolio page</a>
 	        <a href="#" onclick="openTab(event, 'squishly')">Squishly portfolio page</a>
 	        <a href="#" onclick="openTab(event, 'luminary')">Luminary portfolio page</a>
@@ -1159,7 +1229,7 @@
     <a class="footerTop" href="#" aria-label="Back to top">↑</a>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=jour-projects-1"></script>
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();

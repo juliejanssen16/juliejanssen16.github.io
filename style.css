@@ -1586,3 +1586,52 @@ body {
     color: #111 !important;
   }
 }
+
+/* JourHelp & JourPapers project case studies — scoped to the new portfolio content. */
+.jourHomeActions { display:flex; flex-wrap:wrap; gap:.65rem; align-items:center; justify-content:flex-start; }
+.jourHomeActions .featureLink,.jourHomeActions .linkBtn { white-space:normal; text-align:center; }
+.jourPapersHome { margin-top:1rem; background:linear-gradient(125deg,#fff,#fff1f7); }
+.projectCard .jourCardImage { height:auto; aspect-ratio:16/9; object-fit:cover; background:#fff3f7; }
+.jourCaseStudy { text-align:left; }
+.jourCaseStudy .jourProjectHeader { text-align:center; margin:0 0 1.75rem; }
+.jourCaseStudy .jourLead { font-size:clamp(1.05rem,2.1vw,1.3rem); max-width:42rem; }
+.jourCaseStudy .jourBrand { display:block; width:100%; max-height:310px; object-fit:contain; border:1px solid var(--border); background:#fff; margin:1.25rem 0 1rem; border-radius:18px; }
+.jourCaseStudy .jourProjectActions { display:flex; flex-wrap:wrap; gap:.65rem; justify-content:center; align-items:center; margin:1.1rem 0; }
+.jourCaseStudy .jourSecondaryLink { display:inline-flex; justify-content:center; align-items:center; min-height:42px; padding:.55rem .95rem; border:1px solid var(--border); border-radius:8px; text-decoration:none; font-weight:700; color:var(--pink2); background:#fff9fc; text-align:center; }
+.jourCaseStudy .jourSecondaryLink:hover { background:#fce7f3; }
+.jourCaseStudy .jourProjectHeader .statusBadges { justify-content:center; }
+.jourCaseStudy .jourSection { margin-top:2rem; padding-top:1.3rem; border-top:1px solid var(--border); }
+.jourCaseStudy .jourSection h2 { margin:0 0 .75rem; }
+.jourCaseStudy .jourSection p { max-width:100%; margin:.65rem 0; }
+.jourCaseStudy .jourVideo { width:100%; display:block; aspect-ratio:16/9; border-radius:16px; border:1px solid var(--border); background:#fff3f7; box-shadow:var(--shadowSoft); }
+.jourCaseStudy .jourMediaNote { font-size:.9rem; line-height:1.5; color:var(--muted); }
+.jourCaseStudy .jourMediaNote a { color:var(--pink2); text-decoration:underline; text-underline-offset:.2em; }
+.jourCaseStudy .jourFeatureGrid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:.9rem 0; }
+.jourCaseStudy .jourFeatureGrid article { min-width:0; border:1px solid var(--border); border-radius:14px; padding:1.1rem; background:rgba(255,255,255,.82); }
+.jourCaseStudy .jourFeatureGrid h3 { margin:0 0 .35rem; color:var(--pink2); font-size:1.05rem; }
+.jourCaseStudy .jourFeatureGrid p { font-size:.97rem; line-height:1.65; }
+.jourCaseStudy .jourNotice { padding:.9rem 1rem; border-radius:12px; background:#fff1f6; border:1px solid #e8c2d7; color:#563249; font-size:.95rem; }
+.jourCaseStudy .jourGallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:1rem 0; }
+.jourCaseStudy .jourGallery figure { margin:0; min-width:0; background:#fff; padding:.65rem; border-radius:14px; border:1px solid var(--border); }
+.jourCaseStudy .jourGallery a { display:block; }
+.jourCaseStudy .jourGallery img { display:block; width:100%; height:auto; aspect-ratio:16/10; object-fit:contain; margin:0; border-radius:9px; border:0; box-shadow:none; background:#faf6f8; }
+.jourCaseStudy .jourGallery figcaption { margin:.6rem .25rem .25rem; font-size:.93rem; font-weight:700; color:var(--muted); }
+.jourCaseStudy .jourSteps { display:grid; grid-template-columns:1fr; gap:.65rem; list-style:none; counter-reset:jour-step; margin:1rem 0; padding:0; }
+.jourCaseStudy .jourSteps li { position:relative; counter-increment:jour-step; padding:.9rem 1rem .9rem 3.8rem; border:1px solid var(--border); background:#fff; border-radius:12px; }
+.jourCaseStudy .jourSteps li::before { content:counter(jour-step); position:absolute; left:1rem; top:1rem; width:2rem; height:2rem; display:grid; place-items:center; border-radius:50%; font-weight:800; color:var(--pink2); background:#fce7f3; }
+.jourCaseStudy .jourSteps strong { display:block; color:var(--pink2); margin:0 0 .3rem; }
+.jourCaseStudy .jourSteps span { color:var(--muted); line-height:1.55; }
+.jourCaseStudy a:focus-visible,.jourCaseStudy button:focus-visible { outline:3px solid rgba(236,72,153,.5); outline-offset:3px; }
+@media(max-width:640px) {
+  .jourCaseStudy .jourGallery,.jourCaseStudy .jourFeatureGrid { grid-template-columns:1fr; }
+  .jourHomeActions { justify-content:flex-start; }
+  .jourCaseStudy .jourProjectActions > * { width:100%; }
+  .jourCaseStudy .jourVideo { border-radius:10px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .jourCaseStudy *, .jourHomeActions *, .jourPapersHome * { scroll-behavior:auto !important; transition:none !important; }
+}
+@media print {
+ .jourCaseStudy video { display:none !important; }
+ .jourCaseStudy .jourGallery figure { break-inside:avoid; }
+}

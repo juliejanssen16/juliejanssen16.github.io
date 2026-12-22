@@ -140,7 +140,21 @@ cookieSettingsLink?.addEventListener("click", showCookiePopup);
 // =====================
 // TAB SYSTEM
 // =====================
+const jourProjectHashes = new Set(["jourHelpOCD", "jourPapers"]);
+
 function openTab(evt, tabName) {
+  if (!document.getElementById(tabName)) return;
+  if (evt?.currentTarget?.tagName === "A") evt.preventDefault();
+  // Stop a trailer when leaving its project.
+  document.querySelectorAll(".jourCaseStudy video").forEach((video) => {
+    if (!video.closest("#" + tabName)) video.pause();
+  });
+  // Keep the two case studies directly shareable without changing legacy navigation.
+  if (jourProjectHashes.has(tabName)) {
+    history.replaceState(null, "", "#" + tabName);
+  } else if (jourProjectHashes.has(location.hash.slice(1))) {
+    history.replaceState(null, "", location.pathname + location.search);
+  }
   // Hide all tab contents
   const tabContent = document.getElementsByClassName("tabContent");
   for (let i = 0; i < tabContent.length; i++) tabContent[i].style.display = "none";
@@ -170,6 +184,12 @@ window.addEventListener("load", () => {
 
   const homeBtn = document.getElementById("buttonHome");
   if (homeBtn) homeBtn.classList.add("active");
+
+  const requestedProject = location.hash.slice(1);
+  if (jourProjectHashes.has(requestedProject)) {
+    const menuButton = requestedProject === "jourPapers" ? "buttonJourPapers" : "buttonJourHelpOCD";
+    openTab({ currentTarget: document.getElementById(menuButton) }, requestedProject);
+  }
 
   deleteLegacyCookie();
 
