@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Julie Janssen | Portfolio</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg?v=1" />
-    <link rel="stylesheet" href="style.css?v=jour-projects-1" />
+    <link rel="stylesheet" href="style.css?v=studio-1" />
+    <meta name="theme-color" content="#fcfafb" />
+    <link rel="stylesheet" href="portfolio-studio.css?v=1" />
   </head>
  <body>
   <div class="scrollProgress" aria-hidden="true">
@@ -41,7 +43,14 @@
 
   <!-- NAV -->
   <header class="topbar">
-    <div id="tabs" class="tabs-wrap">
+    <div class="navShell">
+      <button class="siteIdentity tablinks" type="button" onclick="openTab(event, 'HomePage')" aria-label="Julie Janssen portfolio home">
+        <img src="favicon.svg?v=1" alt="" width="34" height="34" />
+        <span><strong>Julie Janssen</strong><small>PERSONAL PORTFOLIO</small></span>
+      </button>
+      <nav id="tabs" class="tabs-wrap" aria-label="Main navigation">
+        <button id="buttonHome" class="bubbly-button tablinks" onclick="openTab(event, 'HomePage')">Home</button>
+        <button id="navBestWork" class="bubbly-button tablinks" onclick="openTab(event, 'BestWork')">Best work</button>
       <div class="dropdown">
         <button
   id="projectsBtn"
@@ -91,107 +100,29 @@
 </div>
       </div>
 
-      <button id="buttonHome" class="bubbly-button tablinks" onclick="openTab(event, 'HomePage')">Home</button>
       <button id="buttonContactPage" class="bubbly-button tablinks" onclick="openTab(event, 'ContactPage')">Contact</button>
+      </nav>
     </div>
   </header>
 
-  <!-- TRANSLATE -->
-  <div class="translate-container">
-    <h3 class="translate-heading">🌍 Translate this page</h3>
-    <p id="translateConsentMessage" class="translateConsentMessage">
-      Google Translate loads only after you allow optional external services.
-    </p>
-    <div id="google_translate_element"></div>
-  </div>
-
+  <main id="mainContent">
   <!-- HOME -->
   <div id="HomePage" class="tabContent">
-    <section class="hero">
-      <img src="images/Julie%20-%20Copy.png" id="ImageIntroduction" alt="Photo of Julie Janssen" />
-
+    <section class="hero" aria-labelledby="myName">
       <div class="heroText">
-        <h2 id="myName">Julie Janssen</h2>
-
-        <p class="subtitle">
-          Software Development student • Eindhoven • Web + Game development
-        </p>
-
-        <div class="chips">
-          <span class="chip">C#</span>
-          <span class="chip">JavaScript</span>
-          <span class="chip">HTML</span>
-	          <span class="chip">CSS</span>
-	          <span class="chip">PHP (basic)</span>
-	          <span class="chip">SQL (basic)</span>
-	          <span class="chip">API (basic)</span>
-	          <span class="chip">Svelte</span>
-	          <span class="chip">Bricks Builder</span>
-	          <span class="chip">WooCommerce</span>
-	          <span class="chip">WordPress</span>
-	          <span class="chip">Excel (basic)</span>
-	          <span class="chip">Blender (basic)</span>
-	        </div>
-
-        <p id="introText">
-          Welcome to my portfolio website — my name is Julie Janssen. I'm 20 years old and I study software development at SintLucas in Eindhoven.
-          <br /><br />
-          I enjoy writing stories, socializing, and listening to music. I want to become an autism specialist, and I’m also interested in web development.
-          <br /><br />
-          I’m the owner and creator of JourHelp, a website where I share calm, personal information about OCD, autism, and DID.
-          <br /><br />
-          I’ve always experienced the world a little differently. After professional assessment, I was diagnosed with an unspecified neurodevelopmental condition.
-          <br /><br />
-          Many of my traits closely align with autism. While I do not hold a formal autism diagnosis due to strict diagnostic criteria around early childhood documentation, I deeply relate to autistic experiences.
-          <br /><br />
-          Not everyone who relates to autism has a formal diagnosis, and that doesn’t make their experience any less real.
-          <br /><br />
-          This perspective plays an important role in how I understand and support others, and is reflected in the work I create through JourHelp.
-          <br /><br />
-          I’m willing to learn and try new things, I respect others, and I enjoy working in a team.
-        </p>
-
-	        <div class="heroActions">
-	          <button class="bubbly-button tablinks" onclick="openTab(event, 'BestWork')">View best work</button>
-	          <button class="bubbly-button tablinks" onclick="openTab(event, 'ContactPage')">Contact</button>
-	        </div>
-	      </div>
-	    </section>
-
-	    <section class="jourHelpFeature" aria-labelledby="jourHelpTitle">
-	      <div>
-	        <span class="sectionEyebrow">My own platform</span>
-	        <div class="featureTitleRow">
-	          <h1 id="jourHelpTitle">JourHelp</h1>
-	          <span class="ownerBadge">Owner of JourHelp</span>
-	        </div>
-	        <p>
-	          JourHelp is my website for calm, personal information about OCD, autism, DID,
-	          and related mental health and neurodevelopmental experiences. I created it because, for a long
-	          time, I did not feel like my neurodivergent experience was understood.
-	          I often felt different, like I did not fully belong. Learning about
-	          autism changed my life, and I wanted to create something that could
-	          help at least one person feel less alone. I base my work on both
-	          personal experience and ongoing research into psychology and
-	          neurodivergence. JourHelp now also includes a Toolbox, a personal Calm Plan, a low-stimulation mode, practical support cards and a Discord peer-support community.
-	        </p>
-	      </div>
-	      <div class="jourHomeActions">
-        <a class="featureLink" href="https://jourhelp.nl/" target="_blank" rel="noopener noreferrer">Visit JourHelp</a>
-        <button class="linkBtn tablinks" type="button" onclick="openTab(event, 'jourHelpOCD')">View project</button>
+        <span class="sectionEyebrow heroEyebrow"><span aria-hidden="true"></span> HELLO, I'M</span>
+        <h1 id="myName">Julie Janssen<span>.</span></h1>
+        <p class="heroStatement">Building thoughtful, accessible digital experiences.</p>
+        <p class="heroDescription">Web development, playful interactive projects and a passion for psychology, mental health and calm design.</p>
+        <div class="heroActions">
+          <button class="bubbly-button tablinks" onclick="openTab(event, 'BestWork')">Explore my work <span aria-hidden="true">↗</span></button>
+          <button class="bubbly-button secondaryButton tablinks" onclick="openTab(event, 'ContactPage')">Get in touch</button>
+        </div>
       </div>
-	    </section>
-
-    <section class="jourHelpFeature jourPapersHome" aria-labelledby="jourPapersHomeTitle">
-      <div>
-        <span class="sectionEyebrow">My latest release · A JourHelp project</span>
-        <div class="featureTitleRow"><h1 id="jourPapersHomeTitle">JourPapers</h1><span class="ownerBadge">Playable now</span></div>
-        <p>A cozy, endless 2D browser simulation set in a fictional psychology office. Sort and review detailed dossiers, mark errors, write reports, sign paperwork, scan and file it, and customize your desk with no timer. Available on its own website and itch.io.</p>
-      </div>
-      <div class="jourHomeActions">
-        <a class="featureLink" href="https://jourpapers.nl/" target="_blank" rel="noopener noreferrer">Play JourPapers</a>
-        <button class="linkBtn tablinks" type="button" onclick="openTab(event, 'jourPapers')">View project</button>
-      </div>
+      <figure class="heroPortrait">
+        <img src="images/Julie%20-%20Copy.png" id="ImageIntroduction" alt="Photo of Julie Janssen" />
+        <figcaption><span>Julie Janssen</span><small>Web · Games · Design</small></figcaption>
+      </figure>
     </section>
 	    <section class="portfolioStats" aria-label="Portfolio highlights">
 	      <div class="statItem">
@@ -207,10 +138,90 @@
 	        <span>Awareness guides</span>
 	      </div>
 	    </section>
+    <section class="featuredSection" aria-labelledby="featuredHeading">
+      <div class="sectionHeading"><div><span class="sectionEyebrow">SELECTED WORK</span><h2 id="featuredHeading">Projects with purpose.</h2></div>
+        <button type="button" class="textAction tablinks" onclick="openTab(event, 'BestWork')">View all best work <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="featuredGrid">
+
+	    <article class="jourHelpFeature" aria-labelledby="jourHelpTitle">
+      <img class="featuredArtwork" src="media/jourhelp/trailer-cover.webp" alt="JourHelp official project artwork" loading="lazy" />
+	      <div>
+	        <span class="sectionEyebrow">My own platform</span>
+	        <div class="featureTitleRow">
+	          <h3 id="jourHelpTitle">JourHelp</h3>
+	          <span class="ownerBadge">Owner of JourHelp</span>
+	        </div>
+	        <p>Calm information and practical support for mental health and neurodivergence, with guides, a Toolbox, a Calm Plan and a peer-support community.</p><details class="featureStory"><summary>Why I created JourHelp</summary><p>
+	          JourHelp is my website for calm, personal information about OCD, autism, DID,
+	          and related mental health and neurodevelopmental experiences. I created it because, for a long
+	          time, I did not feel like my neurodivergent experience was understood.
+	          I often felt different, like I did not fully belong. Learning about
+	          autism changed my life, and I wanted to create something that could
+	          help at least one person feel less alone. I base my work on both
+	          personal experience and ongoing research into psychology and
+	          neurodivergence. JourHelp now also includes a Toolbox, a personal Calm Plan, a low-stimulation mode, practical support cards and a Discord peer-support community.
+	        </p></details>
+	      </div>
+	      <div class="jourHomeActions">
+        <a class="featureLink" href="https://jourhelp.nl/" target="_blank" rel="noopener noreferrer">Visit JourHelp</a>
+        <button class="linkBtn tablinks" type="button" onclick="openTab(event, 'jourHelpOCD')">View project</button>
+      </div>
+	    </article>
+
+    <article class="jourHelpFeature jourPapersHome" aria-labelledby="jourPapersHomeTitle">
+      <img class="featuredArtwork" src="media/jourpapers/trailer-cover.webp" alt="JourPapers official project artwork" loading="lazy" />
+      <div>
+        <span class="sectionEyebrow">My latest release · A JourHelp project</span>
+        <div class="featureTitleRow"><h3 id="jourPapersHomeTitle">JourPapers</h3><span class="ownerBadge">Playable now</span></div>
+        <p>A cozy, endless 2D browser simulation set in a fictional psychology office. Sort and review detailed dossiers, mark errors, write reports, sign paperwork, scan and file it, and customize your desk with no timer. Available on its own website and itch.io.</p>
+      </div>
+      <div class="jourHomeActions">
+        <a class="featureLink" href="https://jourpapers.nl/" target="_blank" rel="noopener noreferrer">Play JourPapers</a>
+        <button class="linkBtn tablinks" type="button" onclick="openTab(event, 'jourPapers')">View project</button>
+      </div>
+    </article></div>
+    </section>
+    <section class="aboutSection" aria-labelledby="aboutTitle">
+      <div class="sectionHeading"><div><span class="sectionEyebrow">A LITTLE ABOUT ME</span><h2 id="aboutTitle">The person behind the projects.</h2></div></div>
+      <div class="aboutColumns"><div><p class="subtitle">
+          Software Development student • Eindhoven • Web + Game development
+        </p><p id="introText">
+          Welcome to my portfolio website — my name is Julie Janssen. I'm 20 years old and I study software development at SintLucas in Eindhoven.
+          <br /><br />
+          I enjoy writing stories, socializing, and listening to music. I want to become an autism specialist, and I’m also interested in web development.
+          <br /><br />
+          I’m the owner and creator of JourHelp, a website where I share calm, personal information about OCD, autism, and DID.
+          <br /><br />
+          I’ve always experienced the world a little differently. After professional assessment, I was diagnosed with an unspecified neurodevelopmental condition.
+          <br /><br />
+          Many of my traits closely align with autism. While I do not hold a formal autism diagnosis due to strict diagnostic criteria around early childhood documentation, I deeply relate to autistic experiences.
+          <br /><br />
+          Not everyone who relates to autism has a formal diagnosis, and that doesn’t make their experience any less real.
+          <br /><br />
+          This perspective plays an important role in how I understand and support others, and is reflected in the work I create through JourHelp.
+          <br /><br />
+          I’m willing to learn and try new things, I respect others, and I enjoy working in a team.
+        </p></div><div class="aboutSkills"><h3>My toolkit</h3><div class="chips">
+          <span class="chip">C#</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">HTML</span>
+	          <span class="chip">CSS</span>
+	          <span class="chip">PHP (basic)</span>
+	          <span class="chip">SQL (basic)</span>
+	          <span class="chip">API (basic)</span>
+	          <span class="chip">Svelte</span>
+	          <span class="chip">Bricks Builder</span>
+	          <span class="chip">WooCommerce</span>
+	          <span class="chip">WordPress</span>
+	          <span class="chip">Excel (basic)</span>
+	          <span class="chip">Blender (basic)</span>
+	        </div></div></div>
+    </section>
 
 	    <section class="focusSection" aria-labelledby="focusTitle">
 	      <span class="sectionEyebrow">My focus</span>
-	      <h1 id="focusTitle">What I like to make</h1>
+	      <h2 id="focusTitle">What I like to make</h2>
 	      <div class="focusGrid">
 	        <article>
 	          <h2>Calm Digital Spaces</h2>
@@ -229,7 +240,7 @@
 
 	    <section class="skillsSection" aria-labelledby="skillsTitle">
 	      <span class="sectionEyebrow">Featured skills</span>
-	      <h1 id="skillsTitle">Skills I use in projects</h1>
+	      <h2 id="skillsTitle">Skills I use in projects</h2>
 	      <div class="skillsGrid">
 	        <article>
 	          <h2>Web</h2>
@@ -272,7 +283,7 @@
 
 	    <section class="learningTimeline" aria-labelledby="timelineTitle">
 	      <span class="sectionEyebrow">My journey</span>
-	      <h1 id="timelineTitle">What I am building toward</h1>
+	      <h2 id="timelineTitle">What I am building toward</h2>
 	      <div class="timelineList">
 	        <article class="timelineItem">
 	          <span>01</span>
@@ -485,6 +496,7 @@
 
 	  <!-- EXISTING PROJECT TABS (your content, lightly tidied) -->
   <div id="jourHelpOCD" class="tabContent jourCaseStudy">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
     <header class="jourProjectHeader">
       <span class="sectionEyebrow">My own platform · Psychology &amp; support</span>
       <h1 id="jourHelpOCDTitle">JourHelp</h1>
@@ -529,6 +541,7 @@
   </div>
 
   <div id="jourPapers" class="tabContent jourCaseStudy">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
     <header class="jourProjectHeader">
       <span class="sectionEyebrow">A JourHelp project · Browser game</span>
       <h1 id="jourPapersTitle">JourPapers</h1>
@@ -585,6 +598,7 @@
   </div>
 
 	  <div id="stimQuest" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
 	    <h1 id="stimQuestTitle">StimQuest</h1>
 	    <img src="images/StimQuestFidgetFinder.png" id="stimQuestImage" alt="Screenshot of the StimQuest fidget finder" />
 		    <p id="stimQuestParagraph">
@@ -628,6 +642,7 @@
 		  </div>
 
 	  <div id="squishly" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
 	    <h1 id="squishlyTitle">Squishly</h1>
 	    <img src="images/Squishly.png" id="squishlyImage" alt="Screenshot of the Squishly sensory playground" />
 		    <p id="squishlyParagraph">
@@ -671,6 +686,7 @@
 		  </div>
 
 	  <div id="clickbaitMe" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
 	    <h1 id="clickbaitMeTitle">ClickbaitMe</h1>
 	    <img src="images/ClickbaitMe.png" id="clickbaitMeImage" alt="Screenshot of the ClickbaitMe webgame" />
 		    <p id="clickbaitMeParagraph">
@@ -714,6 +730,7 @@
 		  </div>
 
 	  <div id="luminary" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
 	    <h1 id="luminaryTitle">Luminary</h1>
 	    <img src="images/Luminary.png" id="luminaryImage" alt="Screenshot of the Luminary Bible study project" />
 		    <p id="luminaryParagraph">
@@ -757,6 +774,7 @@
 		  </div>
 
 	  <div id="Pong" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
     <h1 id="PongTitle">PongGame</h1>
     <img src="images/Pong.png" id="PongImage" alt="Image of my pong game" />
 		    <p id="PongParagraph">
@@ -783,6 +801,7 @@
 	  </div>
 
   <div id="Ambition" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
     <h1 id="AmbitionTitle">AmbitionProject</h1>
     <img src="images/Ambition.png" id="AmbitionImage" alt="Image of my ambition game" />
 		    <p id="AmbitionParagraph">
@@ -809,6 +828,7 @@
 	  </div>
 
   <div id="FirstPerson" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
     <h1 id="FirstPersonTitle">FirstPersonShooter</h1>
     <img src="images/FirstPerson.png" id="FirstPersonImage" alt="Image of my first person shooter" />
 		    <p id="FirstPersonParagraph">
@@ -835,6 +855,7 @@
 	  </div>
 
   <div id="MobileGame" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
     <h1 id="MobileGameTitle">MobileGame</h1>
     <img src="images/MobileGame.png" id="MobileGameImage" alt="Image of my mobile game" />
 		    <p id="MobileGameParagraph">
@@ -861,6 +882,7 @@
 	  </div>
 
   <div id="Wandering" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
     <h1 id="WanderingTitle">MindfulWandering</h1>
     <img src="images/MindfulWandering.png" id="MindfulWanderingImage" alt="Image of my mindful wandering game" />
 		    <p id="MindfulWanderingParagraph">
@@ -887,6 +909,7 @@
 	  </div>
 
   <div id="OnTheGo" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
     <h1 id="OnTheGoTitle">MentalHealthOnTheGo</h1>
     <img src="images/OnTheGo.png" id="OnTheGoImage" alt="Image of my mental health on the go project" />
 		    <p id="OnTheGoParagraph">
@@ -913,6 +936,7 @@
 	  </div>
 
   <div id="PointAndClick" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
     <h1 id="PointAndClickTitle">PointAndClick</h1>
     <img src="images/PointAndClick.png" id="PointAndClickImage" alt="Image of my point and click game" />
 		    <p id="PointAndClickParagraph">
@@ -939,6 +963,7 @@
 	  </div>
 
   <div id="BlenderCharacter" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
     <h1 id="BlenderCharacterTitle">BlenderCharacter</h1>
     <img src="images/BlenderCharacter.png" id="BlenderCharacterImage" alt="Image of my blender character" />
 		    <p id="BlenderCharacterParagraph">
@@ -965,6 +990,7 @@
 	  </div>
 
   <div id="textGame" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
     <h1 id="titleTextGame">TextBasedGame</h1>
     <img src="images/TextGameInteractive.png" id="textGameImage" alt="Image of my text based game" />
 		    <p id="textGameParagraph">
@@ -991,6 +1017,7 @@
 	  </div>
 
   <div id="webshop" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
     <h1 id="webshopTitle">Webshop</h1>
     <img src="images/Webshop.png" id="webshopImage" alt="Image of my webshop" />
 		    <p id="webshopParagraph">
@@ -1017,6 +1044,7 @@
 	  </div>
 
 	  <div id="projectPlay" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
 	    <h1 id="playTitle">SweetSweep</h1>
 	    <img src="images/Play.png" id="PlayImage" alt="Image of Project Play" />
 		    <p id="playParagraph">
@@ -1042,6 +1070,7 @@
 		  </div>
 
 	  <div id="effenaar" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
 	    <h1 id="effenaarTitle">Effenaar</h1>
 	    <img src="images/EffenaarScreen.png" id="effenaarImage" alt="Image of the Effenaar assignment" />
 		    <p id="effenaarParagraph">
@@ -1067,6 +1096,7 @@
 		  </div>
 
 	  <div id="cubeWorld" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
 	    <h1 id="cubeWorldTitle">CubeWorld</h1>
 	    <img src="images/CubeWorld.png" id="cubeImage" alt="Image of my CubeWorld game" />
 		    <p id="cubeWorldParagraph">
@@ -1093,6 +1123,7 @@
 		  </div>
 
 	  <div id="loveSwipe" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
 	    <h1 id="loveSwipeTitle">LoveSwipe</h1>
 	    <img src="images/LoveSwipe.png" id="loveImage" alt="Image of my LoveSwipe prototype" />
 		    <p id="loveSwipeParagraph">
@@ -1119,6 +1150,7 @@
 		  </div>
 
 	  <div id="mentalHealthWeek" class="tabContent">
+    <button class="projectBack tablinks" type="button" onclick="openTab(event, 'ProjectsOverview')">← All projects</button>
 	    <h1 id="mentalHealthWeekTitle">MentalHealthWeek</h1>
 	    <img src="images/MentalHealthWeekProject.png" id="mentalHealthWeekImage" alt="Image of my Mental Health Week project" />
 		    <p id="mentalHealthWeekParagraph">
@@ -1155,6 +1187,17 @@
       <br />
       Facebook: Julie Janssen
     </p>
+  </div>
+
+  </main>
+
+  <!-- TRANSLATE -->
+  <div class="translate-container">
+    <h3 class="translate-heading">🌍 Translate this page</h3>
+    <p id="translateConsentMessage" class="translateConsentMessage">
+      Google Translate loads only after you allow optional external services.
+    </p>
+    <div id="google_translate_element"></div>
   </div>
 
   <!-- FOOTER -->
@@ -1230,7 +1273,7 @@
     <a class="footerTop" href="#" aria-label="Back to top">↑</a>
   </footer>
 
-  <script src="script.js?v=jour-projects-1"></script>
+  <script src="script.js?v=studio-1"></script>
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();

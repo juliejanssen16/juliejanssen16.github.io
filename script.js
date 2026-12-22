@@ -167,14 +167,24 @@ function openTab(evt, tabName) {
   const current = document.getElementById(tabName);
   if (current) current.style.display = "block";
 
-  // Active state
+  // Keep the main navigation in sync even when a project card opens a page.
   if (evt && evt.currentTarget) evt.currentTarget.classList.add("active");
+  const sectionButton = tabName === "HomePage" ? "buttonHome" :
+    tabName === "ContactPage" ? "buttonContactPage" :
+    tabName === "BestWork" ? "navBestWork" : "projectsBtn";
+  document.querySelectorAll("#tabs > button, #projectsBtn").forEach((button) => {
+    const active = button.id === sectionButton;
+    button.classList.toggle("navCurrent", active);
+    if (active) button.setAttribute("aria-current", "page");
+    else button.removeAttribute("aria-current");
+  });
 
   // Close dropdown after selection (nice UX)
   closeProjectsMenu();
 
   // Scroll to content smoothly
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+  updateScrollProgress();
 }
 
 window.addEventListener("load", () => {
@@ -183,7 +193,7 @@ window.addEventListener("load", () => {
   if (home) home.style.display = "block";
 
   const homeBtn = document.getElementById("buttonHome");
-  if (homeBtn) homeBtn.classList.add("active");
+  if (homeBtn) { homeBtn.classList.add("active", "navCurrent"); homeBtn.setAttribute("aria-current", "page"); }
 
   const requestedProject = location.hash.slice(1);
   if (jourProjectHashes.has(requestedProject)) {
